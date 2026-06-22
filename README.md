@@ -45,8 +45,8 @@ The four architectures available, when each one is the right choice, and what to
 
 **CIB operations fit:**
 - Regulatory reporting: "Does this submission satisfy BCBS 239 Principle 4?" retrieves the relevant regulatory text and evaluates the submission against it.
-- ISDA clause lookup: "What are the termination provisions in this agreement?" retrieves and summarises the relevant clause.
-- SOP retrieval for exception triage: agent retrieves the resolution SOP for a specific exception type before recommending action.
+- ISDA (International Swaps and Derivatives Association) clause lookup: "What are the termination provisions in this agreement?" retrieves and summarises the relevant clause.
+- SOP (Standard Operating Procedure) retrieval for exception triage: agent retrieves the resolution SOP for a specific exception type before recommending action.
 
 **Decision criteria for RAG:**
 - Answer exists in a known document corpus (SOPs, regulations, contracts)
