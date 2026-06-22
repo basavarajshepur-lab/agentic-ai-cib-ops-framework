@@ -1,13 +1,13 @@
 # Agentic AI for CIB Operations
 ## A Product Manager's Architecture Decision Framework
 
-*By Basavaraj Shepur | AI Product Manager | [linkedin.com/in/basavarajshepur](https://linkedin.com/in/basavarajshepur)*
+*By Basavaraj Shepur | Senior AI Product Manager | [linkedin.com/in/basavarajshepur](https://linkedin.com/in/basavarajshepur)*
 
 ---
 
 ## The Problem This Framework Solves
 
-Every CIB operations team is being asked the same question: where should we deploy AI first, and which architecture should we use?
+Every Corporate Investment Bank (CIB) operations team is being asked the same question: where should we deploy AI first, and which architecture should we use?
 
 The answer is not "agentic AI everywhere." It is not "LLMs for everything." It is a deliberate mapping of problem type to architecture — because a RAG system that excels at regulatory document lookup will fail catastrophically as an autonomous trade settlement agent, and an agentic pipeline sized for exception triage is overengineered for document classification.
 
@@ -189,7 +189,7 @@ AI acts autonomously on high-confidence straight-through decisions. HITL gates r
 
 ## About the Author
 
-Basavaraj Shepur is a Technical Product Manager with 14+ years in financial services AI, data platforms, and operations transformation. He shipped Generative AI into regulated banking production at Deutsche Bank CDO, delivered the responsible AI governance framework that earned CCO sign-off, and led one of the largest AI-driven operations transformations in financial content at LSEG — scaling a 208-specialist function to a team of 10 at 90%+ accuracy.
+Basavaraj Shepur is a Senior AI Product Manager with 14+ years in financial services AI, data platforms, and operations transformation. He shipped Generative AI into regulated banking production at Deutsche Bank CDO, delivered the responsible AI governance framework that earned CCO sign-off, and led one of the largest AI-driven operations transformations in financial content at LSEG — scaling a 208-specialist function to a team of 10 at 90%+ accuracy.
 
 Open to conversations about agentic AI strategy for banking operations.
 
